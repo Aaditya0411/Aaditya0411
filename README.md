@@ -1,14 +1,5 @@
 
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=Hey+I'm+Adityagiri+Goswami;MERN+Stack+Developer;Blockchain+Developer;Open+Source+Contributor;Building+Production+Ready+Projects;Always+Learning+New+Technologies" />
-</p>
-
----
-
-<div align="center">
-
-
 
 <table>
 <tr>
