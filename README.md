@@ -39,11 +39,9 @@ alt="wordmark"/>
 
 💻 Full Stack Developer passionate about building scalable applications
 
-⛓️ Exploring Blockchain, Solidity & Smart Contracts
+⛓️ Exploring LLM, Agentic Ai
 
 🚀 Open Source Contributor
-
-🌱 Learning Web3, Hardhat & Foundry
 
 🎯 Goal → Become a Software Engineer building impactful products
 
@@ -127,23 +125,6 @@ alt="wordmark"/>
 
 </p>
 
----
-
-### ⛓️ Blockchain
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=solidity" />
-<img src="https://skillicons.dev/icons?i=ethereum" />
-<img src="https://skillicons.dev/icons?i=ipfs" />
-
-<img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge" />
-
-</p>
-
----
 
 ### ☁️ Cloud & Deployment
 
@@ -211,12 +192,6 @@ src="https://github-readme-activity-graph.vercel.app/graph?username=Aaditya0411&
 
 🔹 Advanced MERN Applications
 
-🔹 Smart Contract Development
-
-🔹 Decentralized Applications (dApps)
-
-🔹 Blockchain Security
-
 🔹 Open Source Contributions
 
 🔹 Competitive Programming
@@ -263,7 +238,7 @@ src="https://github-readme-activity-graph.vercel.app/graph?username=Aaditya0411&
 
 
 <h2 align="center">
-🚀 From MERN Stack to Web3 — Building the Future One Project at a Time.
+🚀 From MERN Stack to AI — Building the Future One Project at a Time.
 </h2>
 
 <!-- ===================================================== -->
