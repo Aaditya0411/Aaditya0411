@@ -1,38 +1,4 @@
 
-<table>
-<tr>
-
-<td width="42%" valign="top">
-
-<picture>
-<source media="(prefers-color-scheme: light)"
-srcset="https://www.gitskins.com/api/section/portrait?username=aaditya0411&theme=aurora&style=terminal&mode=light"/>
-
-<img
-src="https://www.gitskins.com/api/section/portrait?username=aaditya0411&theme=aurora&style=terminal&mode=dark"
-width="100%"
-alt="portrait"/>
-</picture>
-
-</td>
-
-<td width="58%" valign="top">
-
-<picture>
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="https://www.gitskins.com/api/section/wordmark?username=aaditya0411&theme=aurora&style=terminal&label=Adityagiri+Goswami&mode=light"/>
-
-<img
-src="https://www.gitskins.com/api/section/wordmark?username=aaditya0411&theme=aurora&style=terminal&label=Adityagiri+Goswami&mode=dark"
-width="100%"
-alt="wordmark"/>
-
-</picture>
-
-<br><br>
-
 ### 👨‍💻 About Me
 
 🎓 B.Tech Computer Science Engineering Student
